@@ -6,7 +6,7 @@ Use the AafatLink ridge mark and fictional contour artwork as a visual identity.
 
 ## Operational dashboards
 
-Show the work available to each role on sign-in. Load counts and a single linked record per nonempty queue in one read-only Supabase call. The database checks the active role and applies the session’s row policies. Keep implementation coverage in the traceability document. Demo sessions show navigation without requesting or inventing operational records.
+Show the work available to each role on sign-in. Load counts and a single linked record per nonempty queue in one read-only Supabase call. The database checks the active role and applies the session’s row policies. Keep implementation coverage in the traceability document.
 
 ## Mandatory artifacts before portfolio extras
 
@@ -20,9 +20,9 @@ Show the work available to each role on sign-in. Load counts and a single linked
 
 ## D002: Demonstration access is isolated and explicit
 
-**Decision:** Phase 1 offers role previews through `SessionManager.startDemonstrationSession`. Real login controls remain disabled and labelled for Phase 3.
+**Decision:** The demo role picker signs into dedicated Supabase accounts using credentials configured on the demo machine. The picker requires an explicitly designated development project URL matching the desktop connection. The authenticated account must have the selected role. All operations use the same database policies and workflow functions as standard sign-ins.
 
-**Reason:** This permits UI evaluation without implying that Supabase authentication has succeeded.
+**Reason:** The rehearsal exercises hosted authentication and data permissions using identities dedicated to testing. For a fresh unscheduled assignment, choose an approved and available test volunteer with the matching skill and service area and no active assignment.
 
 ## D003: Desktop configuration contains public values only
 
@@ -72,6 +72,8 @@ Show the work available to each role on sign-in. Load counts and a single linked
 
 ## D010: UC05 conflicts are based on operational overlap
 
+The matching RPC reads candidate names through a coordinator-only database function. This preserves the account table's existing access rules and limits the result to eligible volunteers. Candidate results omit contact numbers and return skill and service area IDs in the same order as their labels.
+
 **Decision:** Block active assignments whose time ranges overlap. Allow non-overlapping scheduled work. Treat an unscheduled new or existing active assignment as a conflict because the system cannot prove that the work is nonconflicting. Reassignment first records the old assignment as `REASSIGNED` and releases the request to `VERIFIED`; the ordinary eligibility flow then selects the replacement.
 
 **Reason:** This protects volunteers from conflicting work without imposing an unnecessarily broad one-active-assignment limit. Reusing the normal assignment operation also prevents a reassignment path from bypassing approval, readiness, skill or service-area checks.
@@ -108,7 +110,7 @@ Show the work available to each role on sign-in. Load counts and a single linked
 
 ## D016: UC11 uses genuine generator polymorphism
 
-**Decision:** Model the four documented reports as subclasses of `ReportGenerator`. `ReportService` selects them by `ReportType` and calls the shared parent operation. Each subclass supplies its query, column order and summary without type checks in the caller.
+**Decision:** Model the four documented reports as subclasses of `ReportStrategyTemplateMethod`. `ReportStrategyContext` selects them by `ReportType` and calls the shared parent operation. Each subclass supplies its query, column order and summary without type checks in the caller.
 
 **Reason:** This is the reviewed design interaction and a meaningful OOP example: the reports share an algorithm shape but vary in committed-data retrieval and presentation metadata.
 
@@ -187,3 +189,7 @@ The onboarding trigger accepts an exact Volunteer selection, creates a pending p
 Review screens request a 60-second Storage link for a committed attachment. The authenticated user's permissions govern signing, and the system browser displays the file. Returning a verified request for missing priority inputs records the reason and clears its current priority so the coordinator can reassess the amended request. The original assessment history remains available.
 
 Reconciliation locks only the authenticated actor’s operation in a restricted database function. The request-specific entry point delegates to this function. This permits reliable commit checks while keeping direct workflow table updates restricted.
+
+## Source navigation, November 28
+
+Presentation controllers share the ui package. Application controllers share application. The larger domain package keeps its subject folders so that account, assignment, request and volunteer types can be found together.

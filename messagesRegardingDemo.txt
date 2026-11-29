@@ -1,0 +1,290 @@
+controllers in code... == in design
+
+use case in code and == ssd and show implementation in app
+
+highly ranked use cases in code and mostly unki implementation in app
+
+then show in db how it does.. db dikhani hai prooer in table form 
+
+3 tier architecture use krna hai how we did this...
+
+all layers and explain kro unko... everything... 
+
+presentation layer
+application layer
+
+(hr layers ka folder)
+
+ide konsa 
+packages and everything bnane sb
+
+
+
+
+basically demo hai not presentation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+question answering...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+use cases and ui ki foles and everything...
+
+no. of use case == no of screens and ui files...
+
+ssd == code ki class sb bilkul word to word ditto sameeeeee
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mapping to ssd in ui
+
+RUBRIC KO PKR K FOLLOW KRNA HAI
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+less ai wala ui.....
+
+mostly vohi ui and class dekh rhe jo highly ranked use cases humne khud likhe hainn...
+
+manage=> add, update , delete SB HONA CHAHIYA 
+
+design bilkul same to codeeeeee
+
+gang of four ke s
+design pattern saare ... unki implementation... kidhr hai aur kaise aur kyu ...
+
+facade ka parameterized constructor... (zaroor baanega)
+
+stretagry pattern... 
+
+low coupling high cohesion 2 points each in code...
+
+pure fabricated class (dev me run time pe jo create ki ho.... is called favricated ... code krte hue jo add krta hai... not in design)
+
+grasp bhi dikha do...
+
+protected variation..?? what it is and where and how implemented
+
+encapsulation must hai??..
+
+documentation dikhao... in hard copy... 
+title page proj name... partner name... 15-20 pages se uper likha toh qatal...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+wht us highly ranked use cases and how they work aur likhne hain apne code k acc
+
+presentation shuru me uske baad demo ..
+
+
+
+
+
+
+
+
+
+
+
+
+scrum se related stuff and scrum master wht he does and how it works and   who was master and etc...
+
+
+
+
+
+
+
+
+
+
+
+
+features of your db ... 
+feasibility 
+semi structural, structural or what?? ... which ide
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+persistence handler gang of four ka 
+gang of four k patterns dikhane... 
+jo lgye kidhr lgye
+kya kiya hai... features kya hain.... kyu kiya hai...
+kahan kahan
+
+
+
+grasp k patterns alg dikhane hain
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+information expert konsi hai...
+
+
+
+
+
+
+
+
+
+Follow the rubric the marks u have given to urself u must show each and every aspect of it in ur project demo
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sir na is baat pr bht focus kiya ha tha if u have for eg 12 usecases to contorller bhi itni hi hona chahiya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Or code ka achi trh parhna bcz sir appsa keh skta ha ka ya sd mein jo ya function ha show me where it is implemented in the code
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Or runtime mein ya bhi dekhlena ka db mein tables show krna hoskta ha ka update ho raha ha ya nhi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

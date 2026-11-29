@@ -1,5 +1,35 @@
 # Work log
 
+## Explicit pattern participant names
+
+The four concrete report strategies carry the Strategy suffix. ReportStrategyContext selects them and ReportStrategyTemplateMethod defines the shared algorithm. Supabase implementations that adapt application interfaces to HTTP use the Adapter suffix. The class and sequence diagrams use the same names.
+
+
+## November 29 folder layout
+
+Production and test packages now start at aafatlink. Supabase adapters are under aafatlink.supabase. FXML and CSS live directly under the resources source root. Package declarations, resource lookups and launcher names follow these paths.
+
+## November 28 source reorganization
+
+Flattened the UI, application controller, service and application setup packages. Updated FXML bindings and test packages. The report implementations retain their existing execution path under explicit Strategy, Template Method and Adapter names. Numeric limits live in AssistanceRequest, PriorityAssessment, ProgressUpdate and TaskCompletion. Updated the class and UC11 sequence diagrams in AfaatLinkDelieverables.
+
+
+## Hosted flood relief rehearsal, November 26
+
+Ran all 12 main success flows through JavaFX against aafatlink-dev using the four authenticated roles. The configured volunteer already had an accepted assignment, so the administrator approved a separate test volunteer dedicated to the drill. The volunteer saved readiness for Food Distribution in Islamabad Capital Territory, accepted the new assignment, recorded 75% progress and submitted completion remarks. The coordinator verified the request, recorded High priority, assigned the volunteer and approved closure. The requester tracked the same request from Pending Verification to Closed.
+
+Read-only verification confirmed one verification, one High priority assessment, one completed assignment, one 75% progress entry, one completion, one approved closure and one volunteer approval audit. The generated Request Status Summary CSV contained one closed High priority flood request for the drill date. The rehearsal produced a local walkthrough with 17 JavaFX screenshots.
+
+## Coordinator volunteer matching, November 26
+
+Reproduced the empty candidate list on aafatlink-dev. The coordinator could read the approved volunteer profile, but the invoker query lost that row when account policies hid the joined account. Applied migration 20261126110000. The Java application client used the configured coordinator demo account and found one eligible volunteer. A rollback-only hosted regression exercised candidate matching, assignment, contact privacy and non-coordinator rejection. All 134 Maven tests passed and packaging succeeded.
+
+## Authenticated demo accounts
+
+Kept the four-role dropdown visible on the login screen. Users select a configured role and enter its test account with one click. The screen shows which selected roles still need local setup.
+
+Replaced the login screen’s local demo preview with Supabase sign-in for configured test accounts. The picker is scoped to the designated demo project. It confirms the selected role against the authenticated account before opening the existing workflows. No database migration is required. Maven clean test and package passed with 134 tests. A JavaFX smoke check with test fixtures verified role selection, mismatch rejection, and the authenticated dashboard. Hosted verification requires the designated test accounts and local credentials described in DEMO_GUIDE.md.
+
 ## AafatLink visual identity, November 24
 
 Added the original ridge mark to authentication and workspace navigation, and authored fictional contour artwork for the authentication screens. Reworked the dashboard layout so the role heading, primary actions, worklist and record links each have a distinct place. Condensed the read-only demo entry on sign-in.
@@ -87,7 +117,7 @@ Implement and validate the PostgreSQL schema, RLS foundation and transactional w
 
 - Rechecked Deliverable 3 and corrected the request schema to include all mandatory fields, request source, possible-duplicate flag and the documented 5 MB evidence limit.
 - Added and deployed `align_request_submission_with_uc01` with idempotent submission, staged-evidence commit and same-ID resubmission RPCs.
-- Added the validated `AssistanceRequestDraft` domain model, `AssistanceRequest` tracking model, GRASP `RequestController`, `WorkflowRepository` and `SupabaseWorkflowRepository`.
+- Added the validated `AssistanceRequestDraft` domain model, `AssistanceRequest` tracking model, GRASP `RequestController`, `WorkflowRepository` and `SupabaseWorkflowRepositoryAdapter`.
 - Added controller, validation, HTTP adapter and migration contract tests.
 - `mvnw clean test`: 41 tests passed with no failures, errors or skips.
 - `mvnw package`: build succeeded.
@@ -175,7 +205,7 @@ Implement and validate the PostgreSQL schema, RLS foundation and transactional w
 
 ### Reliable evidence staging
 
-- Added authenticated private Storage upload/delete through `SupabaseEvidenceStorage`.
+- Added authenticated private Storage upload/delete through `SupabaseEvidenceStorageAdapter`.
 - Added operation preparation, staged-row registration and row-lock reconciliation RPC contracts.
 - Added a restricted definer cleanup RPC that derives the actor from `auth.uid()`, rejects committed operations and marks staged rows as orphan candidates before object cleanup.
 - Connected optional evidence to both initial submission and same-ID resubmission.
@@ -246,7 +276,7 @@ Implement and validate the PostgreSQL schema, RLS foundation and transactional w
 ### UC11 reporting and UC12 access management
 
 - Implemented all four documented reports with validated date, disaster-type, request-status, priority and service-area filters.
-- Added `ReportGenerator` inheritance and runtime polymorphism for Request Status Summary, Outstanding Requests, Volunteer Workload and Response Performance.
+- Added `ReportStrategyTemplateMethod` inheritance and runtime polymorphism for Request Status Summary, Outstanding Requests, Volunteer Workload and Response Performance.
 - Added committed-data Supabase report adapters and CSV export with stable column order and correct field escaping.
 - Implemented administrator-only user listing, role/account-status changes and volunteer approval through `AccessController`, `UserRepository` and the required `WorkflowRepository` active-assignment check.
 - Added own-role, last-active-administrator, incompatible-role, active-assignment and optimistic-version protections in both Java and PostgreSQL.

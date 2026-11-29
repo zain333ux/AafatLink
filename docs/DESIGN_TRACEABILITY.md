@@ -32,7 +32,7 @@ Database foreign keys realize the reviewed associations. Composition between req
 | `RequestReviewController` | UC03, UC04, UC06 | `AssistanceRequest`, `VerificationRecord`, `PriorityAssessment`, `ClosureReview`, `WorkflowRepository` |
 | `AssignmentController` | UC05 | `AssistanceRequest`, `VolunteerProfile`, `VolunteerAssignment`, `VolunteerRepository`, `WorkflowRepository` |
 | `VolunteerController` | UC07-UC10 | `UserRepository`, `VolunteerRepository`, `VolunteerAssignment`, `ProgressUpdate`, `TaskCompletion`, `WorkflowRepository` |
-| `ReportController` | UC11 | `ReportService`, polymorphic `ReportGenerator`, `ReportRepository` |
+| `ReportController` | UC11 | `ReportStrategyContext`, polymorphic `ReportStrategyTemplateMethod`, `ReportRepository` |
 | `AccessController` | UC12 | `UserAccount`, `Role`, `AccessChangeLog`, `UserRepository`, `WorkflowRepository` |
 
 JavaFX presentation controllers remain under `ui` and depend on these plain-Java controllers. They never invoke PostgREST or workflow RPCs directly.
@@ -51,7 +51,7 @@ JavaFX presentation controllers remain under `ui` and depend on these plain-Java
 | UC08 | accept or decline assignment | `VolunteerAssignment.canRespond`, `accept`, `decline` | atomic `respond_to_assignment` RPC |
 | UC09 | record progress | `VolunteerAssignment.recordProgress`, `markInProgress`; `ProgressUpdate.isValid` | `saveProgressAndStatus` plus operation reconciliation |
 | UC10 | complete task | `createCompletion`, `TaskCompletion.hasValidRemarks`, `linkEvidence`, `submitForClosureReview` | staged evidence lifecycle plus atomic completion RPC and reconciliation |
-| UC11 | generate/export report | `ReportController`, `ReportService`, runtime-polymorphic `ReportGenerator.generateReport` | four read-only report functions; CSV export remains local |
+| UC11 | generate/export report | `ReportController`, `ReportStrategyContext`, runtime-polymorphic `ReportStrategyTemplateMethod.generateReport` | four read-only report functions; CSV export remains local |
 | UC12 | update access/reference data | `AccessController`, `UserAccount.canApplyAccessChanges`, `AccessChangeLog`, `ReferenceDataChange` | atomic `update_user_access` and `save_controlled_reference_value` RPCs |
 
 ## Reviewed implementation corrections

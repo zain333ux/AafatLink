@@ -27,6 +27,10 @@ declare
  request_id uuid;
  op uuid := gen_random_uuid();
  result jsonb;
+ skill_id bigint;
+ second_skill_id bigint;
+ area_id bigint;
+ candidate record;
 begin
  perform set_config('request.jwt.claim.sub',requester::text,true);
  perform public.begin_request_operation(op,'SUBMIT_REQUEST');
@@ -86,6 +90,44 @@ begin
      is distinct from result then raise exception 'Reference-data retry lost its result'; end if;
  if not exists(select from public.volunteer_profiles where account_id=volunteer and approval_status='APPROVED') then
    raise exception 'Volunteer approval missing';
+ end if;
+
+ -- A real coordinator can match the volunteer without reading their account row.
+ skill_id := (result->>'reference_id')::bigint;
+ second_skill_id := (public.save_controlled_reference_value(gen_random_uuid(),'VOLUNTEER_SKILL',
+   null,'[EARLIER SORT] ' || op,true,0,'[TEST] Add second skill')->>'reference_id')::bigint;
+ area_id := (public.save_controlled_reference_value(gen_random_uuid(),'SERVICE_AREA',
+   null,'[TEST] ' || op,true,0,'[TEST] Add service area')->>'reference_id')::bigint;
+ perform set_config('request.jwt.claim.sub',volunteer::text,true);
+ perform public.update_volunteer_readiness(
+   (select version from public.volunteer_profiles where account_id=volunteer),
+   '+92000000000','AVAILABLE',null,null,null,array[skill_id,second_skill_id],array[area_id]);
+ begin
+   perform public.find_eligible_volunteers(request_id, skill_id, area_id);
+   raise exception 'Volunteer could call the coordinator matching function';
+ exception when insufficient_privilege then null;
+ end;
+
+ perform set_config('request.jwt.claim.sub',coordinator::text,true);
+ perform public.decide_request_verification(gen_random_uuid(),request_id,
+   (select version from public.assistance_requests where id=request_id),'VERIFIED',null);
+ perform public.record_priority_assessment(gen_random_uuid(),request_id,
+   (select version from public.assistance_requests where id=request_id),'HIGH','HIGH',null);
+ if exists(select from public.accounts where id=volunteer) then
+   raise exception 'Candidate lookup exposed the private volunteer account row';
+ end if;
+ select m.* into strict candidate
+ from public.find_eligible_volunteers(request_id,skill_id,area_id) m
+ where m.volunteer_account_id=volunteer;
+ if candidate.contact_number is not null
+    or candidate.skill_names[array_position(candidate.skill_ids, skill_id)] is distinct from '[TEST] ' || op
+    or candidate.skill_names[array_position(candidate.skill_ids, second_skill_id)] is distinct from '[EARLIER SORT] ' || op then
+   raise exception 'Candidate contact privacy or skill ID/name pairing failed';
+ end if;
+ result := public.assign_volunteer_matching(gen_random_uuid(),request_id,volunteer,
+   (select version from public.assistance_requests where id=request_id),skill_id,area_id);
+ if result->>'assignment_status' is distinct from 'PENDING_ACCEPTANCE' then
+   raise exception 'The matched volunteer could not be assigned';
  end if;
 end $$;
 rollback;

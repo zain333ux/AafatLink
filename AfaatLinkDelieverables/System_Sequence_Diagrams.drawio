@@ -1,0 +1,1059 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17" compressed="false" type="device">
+  <diagram id="ssd01" name="UC01 - Submit Disaster Assistance Request">
+    <mxGraphModel dx="1450" dy="909" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="909" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC01 - Submit Disaster Assistance Request" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="optframe" value="" style="rounded=0;fillColor=none;strokeColor=#222222;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="125" y="413" width="1200" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="optlabel" value="opt [evidence attached]" style="rounded=0;fillColor=#ffffff;strokeColor=#222222;fontSize=16;fontStyle=1;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="125" y="413" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Requester" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="869" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="869" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. openAssistanceRequestForm()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. requestForm(mandatoryFields, disasterTypes)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. attachEvidence(file)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="461" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="493" as="sourcePoint" />
+            <mxPoint x="1260" y="493" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. evidenceAccepted(fileName)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="550" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="582" as="sourcePoint" />
+            <mxPoint x="190" y="582" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. submitAssistanceRequest(disasterType, location, description,&#10;assistanceType, affectedPersonDetails, evidence?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="637" width="1026" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="691" as="sourcePoint" />
+            <mxPoint x="1260" y="691" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. submissionConfirmed(requestId, status = Pending Verification)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="748" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="780" as="sourcePoint" />
+            <mxPoint x="190" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd02" name="UC02 - Track Assistance Request Status">
+    <mxGraphModel dx="1450" dy="666" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="666" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC02 - Track Assistance Request Status" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Requester" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewMyAssistanceRequests()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. requestList(requestId, submittedAt, status)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. viewRequestDetails(requestId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. requestDetails(status, priority, assignmentState, latestProgress, reason?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd03" name="UC03 - Verify Assistance Request">
+    <mxGraphModel dx="1450" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="844" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC03 - Verify Assistance Request" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Coordinator" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewPendingRequests()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. pendingRequests(duplicateFlags)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. viewRequestForVerification(requestId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. requestDetails(requester, assistance, location, evidence, duplicateMatches)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. verifyRequest(requestId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="594" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="626" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. verificationConfirmed(requestId, status = Verified)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="683" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="715" as="sourcePoint" />
+            <mxPoint x="190" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd04" name="UC04 - Prioritize Emergency Request">
+    <mxGraphModel dx="1450" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="844" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC04 - Prioritize Emergency Request" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Coordinator" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewVerifiedRequest(requestId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. requestUrgencyDetails(requestId, severityIndicators, affectedPersons)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. viewPriorityCriteria(requestId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. priorityOptions(criteria, suggestedLevel)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. assignPriority(requestId, selectedLevel, justification?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="594" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="626" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. priorityConfirmed(requestId, selectedLevel, updatedQueuePosition)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="683" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="715" as="sourcePoint" />
+            <mxPoint x="190" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd05" name="UC05 - Assign Volunteer to Assistance Request">
+    <mxGraphModel dx="1450" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="844" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC05 - Assign Volunteer to Assistance Request" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Coordinator" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewEligibleRequest(requestId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. requestRequirements(assistanceType, location, priority, requiredSkills)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. findEligibleVolunteers(requestId, skill, serviceArea, availabilityFilter)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. eligibleVolunteers(skills, availability, serviceArea, workload)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. assignVolunteer(requestId, volunteerId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="594" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="626" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. assignmentConfirmed(assignmentId, state = Pending Acceptance,&#10;requestStatus = Assigned)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="661" width="1026" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="715" as="sourcePoint" />
+            <mxPoint x="190" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd06" name="UC06 - Close Assistance Request">
+    <mxGraphModel dx="1450" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="844" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC06 - Close Assistance Request" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Coordinator" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewRequestsAwaitingClosure()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. requestsAwaitingClosure()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. viewClosureDetails(requestId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. closureReviewDetails(assignment, progressHistory, completionRemarks, evidence)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. approveClosure(requestId, closingRemarks?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="594" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="626" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. closureConfirmed(requestId, status = Closed, assignmentState = Completed)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="683" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="715" as="sourcePoint" />
+            <mxPoint x="190" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd07" name="UC07 - Maintain Volunteer Readiness Profile">
+    <mxGraphModel dx="1450" dy="666" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="666" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC07 - Maintain Volunteer Readiness Profile" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Volunteer" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewReadinessProfile()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. readinessProfile(skills, availability, serviceArea, contactInformation)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. updateReadinessProfile(skills, availability, serviceArea, contactInformation)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. profileUpdateConfirmed(updatedProfile)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd08" name="UC08 - Respond to Assignment">
+    <mxGraphModel dx="1450" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="844" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC08 - Respond to Assignment" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Volunteer" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewPendingAssignments()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. pendingAssignments(assignmentId, requestId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. viewAssignment(assignmentId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. assignmentDetails(assistanceRequired, location, priority)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. acceptAssignment(assignmentId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="594" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="626" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. acceptanceConfirmed(assignmentId, state = Accepted)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="683" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="715" as="sourcePoint" />
+            <mxPoint x="190" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd09" name="UC09 - Update Assistance Task Progress">
+    <mxGraphModel dx="1450" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="844" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC09 - Update Assistance Task Progress" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Volunteer" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewActiveTasks()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. activeTasks(assignmentId, state)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. viewTask(assignmentId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. taskDetails(request, currentState, previousProgress)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. submitProgressUpdate(assignmentId, progressNote, completionPercentage?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="594" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="626" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. progressUpdateConfirmed(updateId, timestamp,&#10;assignmentState = In Progress, requestStatus = In Progress)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="661" width="1026" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="715" as="sourcePoint" />
+            <mxPoint x="190" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd10" name="UC10 - Complete Assistance Task">
+    <mxGraphModel dx="1450" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="844" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC10 - Complete Assistance Task" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Volunteer" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. viewActiveTask(assignmentId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. taskDetails(request, progressHistory)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. openCompletionForm(assignmentId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. completionForm()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. submitTaskCompletion(assignmentId, remarks, evidence?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="594" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="626" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. completionSubmitted(assignmentId,&#10;assignmentState = Awaiting Closure Review,&#10;requestStatus = Awaiting Closure Review)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="639" width="1026" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="715" as="sourcePoint" />
+            <mxPoint x="190" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd11" name="UC11 - Generate Disaster Response Reports">
+    <mxGraphModel dx="1450" dy="909" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="909" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC11 - Generate Disaster Response Reports" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="optframe" value="" style="rounded=0;fillColor=none;strokeColor=#222222;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="125" y="591" width="1200" height="236" as="geometry" />
+        </mxCell>
+        <mxCell id="optlabel" value="opt [CSV export requested]" style="rounded=0;fillColor=#ffffff;strokeColor=#222222;fontSize=16;fontStyle=1;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="125" y="591" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Coordinator / Administrator" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="869" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="869" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. openReportingModule()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. reportOptions(types, availableFilters)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. generateReport(reportType, dateRange, disasterType?,&#10;status?, priority?, serviceArea?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="394" width="1026" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. reportResult(summaryTotals, averages, rows)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. exportReportToCSV(destination)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="639" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="671" as="sourcePoint" />
+            <mxPoint x="1260" y="671" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. csvExportConfirmed(fileName)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="728" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="760" as="sourcePoint" />
+            <mxPoint x="190" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ssd12" name="UC12 - Configure User Access Permissions">
+    <mxGraphModel dx="1450" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="844" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="UC12 - Configure User Access Permissions" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="1370" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="System Sequence Diagram — Main Success Scenario" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="40" y="66" width="1370" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;strokeColor=#111111;fillColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="165" y="103" width="50" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="actorlabel" value="Administrator" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="174" width="310" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value=":AafatLinkSystem" style="rounded=0;html=0;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#111111;strokeWidth=2;fontFamily=Arial;fontSize=19;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="121" width="252" height="67" as="geometry" />
+        </mxCell>
+        <mxCell id="lifea" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="198" as="sourcePoint" />
+            <mxPoint x="190" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lifes" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 5;strokeColor=#555555;strokeWidth=1.4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="188" as="sourcePoint" />
+            <mxPoint x="1260" y="804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label1" value="1. openAccessAdministration()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="238" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg1" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="270" as="sourcePoint" />
+            <mxPoint x="1260" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label2" value="2. usersWithRolesAndAccountStatus()" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="327" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg2" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="359" as="sourcePoint" />
+            <mxPoint x="190" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label3" value="3. viewAccessConfiguration(userId)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="416" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg3" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="448" as="sourcePoint" />
+            <mxPoint x="1260" y="448" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label4" value="4. accessConfiguration(role, permissions, accountStatus, volunteerApproval?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="505" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg4" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="537" as="sourcePoint" />
+            <mxPoint x="190" y="537" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label5" value="5. updateAccessConfiguration(userId, role, permissions, accountStatus, volunteerApproval?)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="594" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg5" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190" y="626" as="sourcePoint" />
+            <mxPoint x="1260" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label6" value="6. accessUpdateConfirmed(userId, effectiveFrom = nextLogin)" style="text;html=0;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontFamily=Arial;fontColor=#111111;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="212" y="683" width="1026" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="msg6" value="" style="edgeStyle=none;rounded=0;startArrow=none;endArrow=block;endFill=1;endSize=11;strokeColor=#111111;strokeWidth=2;dashed=1;dashPattern=8 5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="715" as="sourcePoint" />
+            <mxPoint x="190" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="unused" parent="1" value="" visible="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

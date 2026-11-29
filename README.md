@@ -6,7 +6,7 @@ AafatLink is a Java desktop system for disaster assistance requests, volunteer c
 
 The complete UC01-UC12 academic baseline is implemented across JavaFX screens, plain-Java application controllers, domain rules, repository interfaces, Supabase HTTP adapters and deployed PostgreSQL migrations. Automated coverage includes request submission and tracking, verification, priority, assignment, readiness, assignment response, task progress, completion, closure, four polymorphic reports and audited access management. Live evaluation data and final same-computer password-recovery proof still require owner-controlled credentials; optional portfolio additions remain lower priority than demonstrating the reviewed artifacts.
 
-Demonstration accounts are read-only and never imitate successful remote writes. All operational access still depends on a real Supabase session and database policies.
+Demo accounts are dedicated Supabase users with normal role permissions. Their actions persist in the configured demo database.
 
 ## Technology
 
@@ -29,14 +29,14 @@ Requirements: a JDK 17 or newer. The project includes Maven Wrapper scripts.
 .\mvnw.cmd javafx:run
 ```
 
-Without Supabase settings, AafatLink opens in clearly labelled demonstration mode. For connected mode, define `AAFATLINK_SUPABASE_URL` and `AAFATLINK_SUPABASE_PUBLISHABLE_KEY` in the launch environment. Never provide a secret or service-role key to the desktop client.
+Define `AAFATLINK_SUPABASE_URL` and `AAFATLINK_SUPABASE_PUBLISHABLE_KEY` in the launch environment to enable sign-in. For one-click demo sign-in, follow the [demo account setup](docs/DEMO_GUIDE.md#configuring-one-click-demo-sign-in). Never provide a secret or service-role key to the desktop client.
 
 ## Eclipse import
 
 1. Open Eclipse and select **File > Import > Maven > Existing Maven Projects**.
 2. Select this repository folder and import the detected `pom.xml`.
 3. Confirm the project JRE is Java 17 or newer.
-4. Run `pk.edu.nu.aafatlink.Launcher` as a Java application, or run the Maven goal `javafx:run`.
+4. Run `aafatlink.Launcher` as a Java application, or run the Maven goal `javafx:run`.
 
 The application intentionally uses the classpath instead of `module-info.java`. This keeps JavaFX FXML controller loading and Eclipse imports straightforward while preserving package boundaries in code.
 

@@ -1,10 +1,12 @@
 # AafatLink project handoff
 
+## Hosted demonstration, November 26
+
+All 12 main success flows were rehearsed in JavaFX on aafatlink-dev. The completed flood drill is retained with its High priority assessment, volunteer progress, closure and volunteer approval audit. The reports view generated a Request Status Summary and the application exported it to CSV. See WORK_LOG.md for the verification and BLOCKERS.md for remaining release checks.
+
 ## Operational dashboards, November 24
 
-The shell opens a live dashboard for the signed-in role. Selecting a preview opens the underlying workflow with that record selected. Demo sessions can explore the same destinations without loading live records. See BLOCKERS.md for the remaining release checks.
-
-The linked aafatlink-dev database is current through migration 20261124180000 (26 migrations). A read-only account check found two active verified Requesters and one active verified Volunteer. The four-role hosted rehearsal still needs designated Coordinator and Administrator test accounts.
+The shell opens a live dashboard for the signed-in role. Selecting a preview opens the underlying workflow with that record selected. The demo picker signs into configured Supabase test accounts using the normal workflows and persists changes. Follow DEMO_GUIDE.md to configure the picker and BLOCKERS.md for the remaining release checks.
 
 ## 1. Original handoff baseline
 
@@ -16,7 +18,7 @@ The linked aafatlink-dev database is current through migration 20261124180000 (2
 - Verification at handoff: `124` tests passed; `mvnw.cmd package` succeeded; the Requester dashboard and request form were visually inspected at 1280 x 720.
 - Git working tree was clean when this handoff was prepared.
 
-Live evaluation accounts and a complete retained demonstration dataset are not prepared yet. That is the main difference between “implemented” and “ready for a ten-minute live evaluation.”
+The original handoff preceded the hosted demonstration and retained drill described above.
 
 ## 2. Read these files first
 
@@ -54,11 +56,11 @@ Never use or commit a service-role key, database password, account password or `
 
 ### M1. Fix public Volunteer registration
 
-This is the first code change. The registration UI currently allows Requester or Volunteer selection, but `RegistrationViewController` calls `AuthenticationController.register` without the selected type. `SupabaseAuthClient` therefore sends only `display_name`, and the auth trigger creates every account as `REQUESTER`.
+This is the first code change. The registration UI currently allows Requester or Volunteer selection, but `RegistrationViewController` calls `AuthenticationController.register` without the selected type. `SupabaseAuthAdapter` therefore sends only `display_name`, and the auth trigger creates every account as `REQUESTER`.
 
 Implement the smallest secure correction:
 
-1. Add a `UserRole accountType` argument through `AuthService.register`, `AuthenticationController.register` and `SupabaseAuthClient.register`.
+1. Add a `UserRole accountType` argument through `AuthService.register`, `AuthenticationController.register` and `SupabaseAuthAdapter.register`.
 2. Pass `accountTypeBox.getValue()` from `RegistrationViewController`.
 3. Reject every public value except `REQUESTER` and `VOLUNTEER` in Java.
 4. Send a narrowly named auth metadata value such as `account_type`.

@@ -1,7 +1,7 @@
 # External blockers
 
-## Hosted evaluation, November 24
+## Hosted evaluation, November 26
 
-The linked aafatlink-dev database is current through migration 20261124180000 (26 migrations). A read-only account check found two active verified Requesters and one active verified Volunteer. The four-role hosted rehearsal still needs designated Coordinator and Administrator test accounts.
+All four roles signed in and exercised the 12 main success flows on aafatlink-dev. The retained flood drill is Closed, its assignment is Completed, and the filtered Request Status Summary was exported. See WORK_LOG.md for the verified records.
 
-Once the privileged test accounts are designated, prepare the evaluation data and confirm volunteer approval, availability, skills and service areas. Rehearse the four roles in JavaFX against hosted Auth, PostgREST and Storage. Check dashboard counts and record links alongside submission, signed evidence, retries, queue order, LAN response times and the timed scenario. Complete password recovery using the mailbox and computer that initiated it. Record the results before tagging the release.
+The main-flow rehearsal used completion remarks. Hosted checks for signed evidence, password recovery, retries, queue order and LAN response times remain separate release checks.
